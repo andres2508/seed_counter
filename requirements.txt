@@ -1,0 +1,4 @@
+cherrypy
+pillow
+opencv-python-headless
+numpy
